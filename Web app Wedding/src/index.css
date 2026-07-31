@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  
+  --color-wedding-bg: #fff8f8;
+  --color-wedding-surface: #fff8f8;
+  --color-wedding-primary: #6b5a60;
+  --color-wedding-secondary: #735c00;
+  --color-wedding-accent: #fce4ec;
+  --color-wedding-gold: #d4af37;
+  --color-wedding-text: #201a1c;
+  --color-wedding-muted: #4d4447;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #fff8f8;
+  color: #201a1c;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(252, 228, 236, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(115, 92, 0, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(115, 92, 0, 0.4);
+}

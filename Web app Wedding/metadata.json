@@ -1,0 +1,6 @@
+{
+  "name": "Everlasting Wishboard",
+  "description": "Digital wedding wishboard and live guest memory gallery for Wanwisa & Adisorn's special day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
